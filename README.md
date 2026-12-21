@@ -30,7 +30,7 @@ docker pull ghcr.io/esfahanahan/php-alpine:8.5.13-mysql-nginx
 docker pull ghcr.io/esfahanahan/php-alpine:8.5.13-mysql-nginx-alpine3.24
 ```
 
-PHP lines currently built, including the fixes for CVE-2026-129289, CVE-2026-126714, and CVE-2026-115560: `8.2.36`, `8.3.37`, `8.4.28`, `8.5.13` on Alpine 3.24. There is no `latest` tag. Pin a digest when a deploy must not change on rebuild.
+PHP lines currently built, including the fixes for CVE-2026-129289, CVE-2026-126714, and CVE-2026-115560: `8.2.36`, `8.3.37`, `8.4.29`, `8.5.13` on Alpine 3.24. There is no `latest` tag. Pin a digest when a deploy must not change on rebuild.
 
 ## Usage
 To run from current dir
